@@ -3,7 +3,7 @@
 针对日本游戏《ぽちゃガチョ！》客服工单的自动回复助手。3 天技术测试题交付版本。
 
 - **核心能力**：日文工单 → 解析 → 关键词路由 / RAG 召回 → 三档置信度判定 → 自动回复 或 转人工 + 中文摘要
-- **技术栈**：[PocketFlow](https://github.com/The-Pocket/PocketFlow)（Agent 编排）+ DashScope `qwen-plus`（LLM）+ DashScope `text-embedding-v3`（向量）+ FAISS（本地向量索引）+ Streamlit（演示 UI）
+- **技术栈**：[PocketFlow](https://github.com/The-Pocket/PocketFlow)（Agent 编排）+ DashScope `自定`（LLM）+ DashScope `text-embedding-v3`（向量）+ FAISS（本地向量索引）+ Streamlit（演示 UI）
 - **知识库**：Markdown + YAML frontmatter，Git 版本管理，运营友好热更新
 
 > 关于"思路复盘"和"为什么这样设计"，请见 [docs/design.md](docs/design.md)。
