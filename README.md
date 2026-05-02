@@ -68,7 +68,7 @@ cp .env.example .env
 ```
 
 > 没有 DashScope key 的话，可在 https://dashscope.console.aliyun.com/apiKey 创建。
-> 默认模型为 `qwen-plus` + `text-embedding-v3`，单次跑通 demo 大约消耗 < ¥0.05。
+> 默认模型为 `qwen 单模态（单模态适配dashscope.call）` + `text-embedding-v3`，单次跑通 demo 大约消耗 < ¥0.05。
 
 ### 3. 一键构建知识库 + 索引
 
@@ -161,20 +161,8 @@ python tests/test_offline.py
 # 端到端 mock 测试（不需 API key，用假向量验证 Pipeline）
 python tests/test_online_mock.py
 ```
-
 ---
 
-## 六、交付物对应表
+## 六、已知限制 & 后续迭代
 
-| 交付物 | 位置 |
-|---|---|
-| **A. 源代码** | 整个仓库 + 本 README |
-| **A. 录屏** | `docs/demo.mp4`（5-8 分钟，跑 5 个 Streamlit demo） |
-| **B. 思路复盘** | [docs/design.md](docs/design.md) |
-| **C. AI 协作日志** | [chat_log/](chat_log/) |
-
----
-
-## 七、已知限制 & 后续迭代
-
-详见 [docs/design.md](docs/design.md) §6 "未来迭代方向"。
+详见 [design.md](design.md) §6 "未来迭代方向"。
