@@ -1,0 +1,28 @@
+# Customer support assistant MVP dependencies
+
+# PocketFlow: 100-line agent orchestration framework
+pocketflow>=0.0.2
+
+# DashScope (Qwen) SDK for LLM and embedding
+dashscope>=1.20.0
+
+# Vector index (lightweight, well-supported on Windows; we maintain our own metadata store)
+faiss-cpu>=1.8.0
+numpy>=1.26.0
+
+# Demo UI
+streamlit>=1.31.0
+
+# Data parsing
+pandas>=2.1.0
+openpyxl>=3.0.10
+python-dotenv>=1.0.0
+
+# Markdown KB with YAML frontmatter
+python-frontmatter>=1.1.0
+
+# String similarity for offline template clustering
+rapidfuzz>=3.6.0
+
+# Optional: BM25 hybrid retrieval
+rank-bm25>=0.2.2
